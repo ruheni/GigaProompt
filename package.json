@@ -29,7 +29,7 @@
     "eslint-config-next": "13.1.1",
     "focus-trap-react": "^10.0.2",
     "framer-motion": "^8.4.2",
-    "langchain": "^0.0.75",
+    "langchain": "^0.3.37",
     "lucide-react": "^0.105.0-alpha.4",
     "ms": "^2.1.3",
     "next": "13.3.4",
